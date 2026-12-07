@@ -42,9 +42,9 @@ else()
 	# version (or branch, or commit) just pass the variable - ie., `cmake
 	# -DFALCOSECURITY_LIBS_VERSION=dev ..`
 	if(NOT FALCOSECURITY_LIBS_VERSION)
-		set(FALCOSECURITY_LIBS_VERSION "17a7da6ceb65628c34ca8c9874dd6e9d1a5a1039")
+		set(FALCOSECURITY_LIBS_VERSION "ec44513c11ab12d496e00e67467b584ce8ff70cb")
 		set(FALCOSECURITY_LIBS_CHECKSUM
-			"SHA256=8a042838f79f40564f5a96dbc2a1cd4c67aee6f409cef2a719b1b0988a82e8fc"
+			"SHA256=1b7107f626902a69b6952f7ebdab485e818deeb7abafa4564b35bb09ceceb039"
 		)
 	endif()
 
